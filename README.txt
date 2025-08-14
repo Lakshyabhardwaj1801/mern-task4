@@ -1,0 +1,1 @@
+Multer is used; uploadRoutes returns demo URL. To use Cloudinary, set CLOUD_NAME and keys and use multer-storage-cloudinary.
